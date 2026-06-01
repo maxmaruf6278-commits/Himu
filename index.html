@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Himu ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+    background:linear-gradient(135deg,#fde2e4,#fad2e1,#e2ece9);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:700px;
+}
+
+.card{
+    background:#ffffff;
+    border-radius:25px;
+    padding:35px 25px;
+    text-align:center;
+    box-shadow:0 10px 40px rgba(0,0,0,.08);
+}
+
+.heart{
+    font-size:55px;
+    animation:beat 1.5s infinite;
+}
+
+@keyframes beat{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.08);}
+}
+
+h1{
+    color:#d63384;
+    margin-top:10px;
+    font-size:32px;
+}
+
+.subtitle{
+    color:#777;
+    margin-top:8px;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#d63384;
+    color:#fff;
+    border:none;
+    padding:15px 30px;
+    border-radius:50px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+}
+
+.letter{
+    display:none;
+    text-align:left;
+    margin-top:25px;
+    background:#fff7fb;
+    border-radius:20px;
+    padding:25px;
+    line-height:1.9;
+    color:#333;
+    animation:fade .8s ease;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.footer{
+    margin-top:20px;
+    text-align:center;
+    color:#999;
+    font-size:14px;
+}
+
+@media(max-width:600px){
+
+    h1{
+        font-size:26px;
+    }
+
+    .card{
+        padding:25px 18px;
+    }
+
+    .letter{
+        font-size:15px;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<div class="heart">❤️</div>
+
+<h1>For Himu</h1>
+
+<p class="subtitle">
+A Small Message From Maruf
+</p>
+
+<button class="btn" onclick="openLetter()">
+💌 Open My Heart
+</button>
+
+<div class="letter" id="letter">
+
+<p>
+
+হিমু,
+
+<br><br>
+
+জানি তুমি আমার ওপর রাগ করে আছো। সত্যি বলতে, তোমার রাগ করার কারণও হয়তো আছে। আমি সব সময় ঠিক কথা বলি না, সব সময় তোমাকে বুঝতেও পারি না। কিন্তু তোমাকে হারানোর ভয়টা আমি সত্যিই অনুভব করি।
+
+<br><br>
+
+আজ সারাদিন তোমার কথাই মনে পড়ছে। বারবার মনে হচ্ছে, যদি তুমি একটা মেসেজ দিতে, যদি বলতে "আচ্ছা, ঠিক আছে"। তোমার সাথে কথা না হলে দিনটা কেমন যেন অসম্পূর্ণ লাগে।
+
+<br><br>
+
+আমি জানি শুধু "সরি" বললেই সব ঠিক হয়ে যায় না। তবুও বলছি, আমি সত্যিই দুঃখিত যদি আমার কোনো কথা বা কাজ তোমাকে কষ্ট দিয়ে থাকে।
+
+<br><br>
+
+তুমি হয়তো ভাবছো আমি এসব কথা হঠাৎ কেন বলছি। কারণ তুমি আমার কাছে গুরুত্বপূর্ণ। খুব গুরুত্বপূর্ণ। তোমার হাসি, তোমার রাগ, তোমার অভিমান—সবকিছুই আমার জীবনের একটা অংশ হয়ে গেছে।
+
+<br><br>
+
+আমি চাই না আমাদের মধ্যে দূরত্ব তৈরি হোক। আমি চাই আমরা আগের মতো কথা বলি, হাসি, ঝগড়া করি, আবার নিজেরাই মিটমাট করে ফেলি।
+
+<br><br>
+
+আর হ্যাঁ, তুমি হয়তো এখন রাগের মাথায় এটা পড়ছো, কিন্তু একটা ছোট্ট কথা বলি?
+
+<br><br>
+
+<b>আমি তোমাকে অনেক ভালোবাসি, হিমু। ❤️</b>
+
+<br><br>
+
+সবসময় তোমার,<br>
+<b>মারুফ 🌹</b>
+
+</p>
+
+</div>
+
+</div>
+
+<div class="footer">
+Made With ❤️ By Maruf
+</div>
+
+</div>
+
+<script>
+function openLetter(){
+    const letter = document.getElementById("letter");
+
+    if(letter.style.display === "block"){
+        letter.style.display = "none";
+    }else{
+        letter.style.display = "block";
+    }
+}
+</script>
+
+</body>
+</html>
